@@ -26,3 +26,5 @@ dist-ssr
 .env
 .env.local
 .env.*.local
+# Generated survey config (scripts/write-survey-config.mjs)
+public/youth-guidelines-review-2026/config.js

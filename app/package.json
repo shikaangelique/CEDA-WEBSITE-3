@@ -8,8 +8,9 @@
     "build": "vite build",
     "lint": "eslint .",
     "preview": "vite preview",
-    "prebuild": "node scripts/generate-sitemap.mjs",
-    "optimize-images": "node scripts/optimize-images.mjs"
+    "prebuild": "node scripts/generate-sitemap.mjs && node scripts/write-survey-config.mjs",
+    "optimize-images": "node scripts/optimize-images.mjs",
+    "predev": "node scripts/write-survey-config.mjs"
   },
   "dependencies": {
     "@supabase/supabase-js": "^2.104.1",
