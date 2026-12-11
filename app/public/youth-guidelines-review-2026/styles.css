@@ -207,3 +207,7 @@ dialog p { font-size: 16px; }
   .gap-step select { font-size: 14px; }
 }
 @media(prefers-reduced-motion: reduce) { .ai-badge { animation: none !important; } }
+
+/* Political party guided response. */
+.party-help { font-size: 14px; color: #6c7d61; margin: -4px 0 10px; }
+.party-cascade fieldset { border: 0; padding: 0; margin: 0; }
