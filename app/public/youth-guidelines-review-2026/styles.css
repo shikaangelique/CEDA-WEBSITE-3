@@ -211,3 +211,8 @@ dialog p { font-size: 16px; }
 /* Political party guided response. */
 .party-help { font-size: 14px; color: #6c7d61; margin: -4px 0 10px; }
 .party-cascade fieldset { border: 0; padding: 0; margin: 0; }
+
+/* Link to the quick guide (summary PDF). */
+.intro-instructions .summary-direction { background: #fff; border-radius: 10px; padding: 12px 16px; font-size: 15px; margin: 14px 0 0; }
+.summary-direction a { font-weight: 600; }
+.document-links { display: flex; gap: 16px; }
